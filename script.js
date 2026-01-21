@@ -1,5 +1,5 @@
 /******************** CONFIGURATION ********************/
-const CHANNEL_ID = "YOUR_CHANNEL_ID";        // <-- put your ThingSpeak Channel ID
+const CHANNEL_ID = "3235139";        // <-- put your ThingSpeak Channel ID
 const READ_API_KEY = "D335IVKX60TK0MCY";     // Read API Key
 const WRITE_API_KEY = "EJJPGKCRTLWJ5SA9";    // Write API Key
 const UPDATE_INTERVAL = 20000;               // 20 seconds (ThingSpeak limit)
