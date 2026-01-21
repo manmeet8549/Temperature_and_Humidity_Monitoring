@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IoT Temperature & Humidity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>IoT Monitoring Dashboard</h1>
+  <p>Temperature • Humidity • Mode Control</p>
+</header>
+
+<main>
+
+  <div class="cards">
+    <div class="card temp">
+      <h3>Temperature</h3>
+      <p id="temp">-- °C</p>
+    </div>
+
+    <div class="card hum">
+      <h3>Humidity</h3>
+      <p id="hum">-- %</p>
+    </div>
+
+    <div class="card status">
+      <h3>Status</h3>
+      <p id="status" class="normal">NORMAL</p>
+    </div>
+  </div>
+
+  <div class="modes">
+    <button onclick="setMode('atmosphere')">Atmosphere</button>
+    <button onclick="setMode('agriculture')">Agriculture</button>
+    <button onclick="setMode('room')">Room</button>
+  </div>
+
+  <div class="graph">
+    <canvas id="chart"></canvas>
+  </div>
+
+</main>
+
+<footer>
+  <p>IoT Project | NodeMCU ESP8266</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
